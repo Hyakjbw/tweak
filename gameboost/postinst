@@ -1,0 +1,7 @@
+#!/bin/sh
+
+# Chỉ cấp quyền Root cho thằng Helper. Tha cho cái App để nó không bị văng.
+chown root:wheel /var/jb/usr/bin/gameboosthelper 2>/dev/null
+chmod 4755 /var/jb/usr/bin/gameboosthelper 2>/dev/null
+
+exit 0

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>TỐI ƯU HIỆU NĂNG PHẦN CỨNG</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.yourname.gameboost</string>
+			<key>key</key>
+			<string>thermalEnabled</string>
+			<key>label</key>
+			<string>1. Tắt Nhiệt Độ (Thermal)</string>
+			<key>PostNotification</key>
+			<string>com.yourname.gameboost.prefs-changed</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.yourname.gameboost</string>
+			<key>key</key>
+			<string>daemonEnabled</string>
+			<key>label</key>
+			<string>2. Đóng Băng Daemon Rác</string>
+			<key>PostNotification</key>
+			<string>com.yourname.gameboost.prefs-changed</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.yourname.gameboost</string>
+			<key>key</key>
+			<string>aiEnabled</string>
+			<key>label</key>
+			<string>3. Dừng AI &amp; Tracking</string>
+			<key>PostNotification</key>
+			<string>com.yourname.gameboost.prefs-changed</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.yourname.gameboost</string>
+			<key>key</key>
+			<string>servicesEnabled</string>
+			<key>label</key>
+			<string>4. Ngủ Đông Dịch Vụ Mạng</string>
+			<key>PostNotification</key>
+			<string>com.yourname.gameboost.prefs-changed</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.yourname.gameboost</string>
+			<key>key</key>
+			<string>pingEnabled</string>
+			<key>label</key>
+			<string>5. Tối Ưu Ping (Network)</string>
+			<key>PostNotification</key>
+			<string>com.yourname.gameboost.prefs-changed</string>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>TỐI ƯU ĐỒ HỌA &amp; MÀN HÌNH</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.yourname.gameboost</string>
+			<key>key</key>
+			<string>blurEnabled</string>
+			<key>label</key>
+			<string>6. Tắt Hiệu Ứng Blur (Nhẹ GPU)</string>
+			<key>PostNotification</key>
+			<string>com.yourname.gameboost.prefs-changed</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.yourname.gameboost</string>
+			<key>key</key>
+			<string>forceFpsEnabled</string>
+			<key>label</key>
+			<string>7. Chống Kẹt FPS (Ép 60Hz)</string>
+			<key>PostNotification</key>
+			<string>com.yourname.gameboost.prefs-changed</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.yourname.gameboost</string>
+			<key>key</key>
+			<string>keepAliveEnabled</string>
+			<key>label</key>
+			<string>8. Ép Xung CPU (Keep-Alive)</string>
+			<key>PostNotification</key>
+			<string>com.yourname.gameboost.prefs-changed</string>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>TÁC VỤ THỦ CÔNG</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>🚀 DỌN DẸP RAM SÂU NGAY LẬP TỨC</string>
+			<key>action</key>
+			<string>purgeRamAction:</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>CÔNG CỤ BÁO CÁO HỆ THỐNG</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>📊 PHÂN TÍCH CPU &amp; RAM (LIVE)</string>
+			<key>action</key>
+			<string>checkSystemStatus:</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>Game Boost ULTRA</string>
+</dict>
+</plist>
